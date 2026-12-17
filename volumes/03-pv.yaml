@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: mongodb
+spec:
+  accessModes:
+  - ReadWriteOnce
+  capacity:
+    storage: 4Gi
+  csi:
+    driver: ebs.csi.aws.com
+    fsType: ext4
+    volumeHandle: vol-091abe7fc11f02de2 # e volume nadi kadhu siva redy di nv create cheyali error rakunda run avvali ni volume nv create cheyali ala go to reference book
